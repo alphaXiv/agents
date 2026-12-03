@@ -163,6 +163,11 @@ const testCases: ClassifyErrorTestCase[] = [
     error: "This model is currently experiencing high demand",
     expected: { kind: "model_unavailable" },
   },
+  {
+    name: "classifies model unavailable from service unavailable message without status",
+    error: "Service Unavailable",
+    expected: { kind: "model_unavailable" },
+  },
 
   // Context overflow
   {
